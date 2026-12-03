@@ -69,8 +69,9 @@ const toastId = `${id}-toast`;
     display: inline-flex;
     align-items: center;
     gap: 0.375rem;
-    min-block-size: 2.35rem;
-    padding: 0.55rem 1rem;
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+    padding: 0.625rem 1.125rem;
     border: 1px solid transparent;
     border-radius: 999px;
     background: var(--color-crimson);
@@ -161,7 +162,7 @@ const toastId = `${id}-toast`;
     cursor: pointer;
   }
   .toast-close:hover { background: rgba(255, 255, 255, 0.28); }
-  @media (pointer: coarse) {
+  @media (pointer: coarse), (max-width: 820px) {
     .toast-close { min-inline-size: 2.75rem; min-block-size: 2.75rem; }
   }
 

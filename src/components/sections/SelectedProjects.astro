@@ -292,22 +292,23 @@ const shortName = (title: string) => title.split(' — ')[0];
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
-    padding-block-start: 0.875rem;
+    gap: 0.5rem 0.75rem;
+    padding-block-start: 0.5rem;
     border-top: 1px solid rgba(31, 26, 23, 0.1);
   }
   .project-action-group {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 1rem;
+    gap: 0.5rem 1.25rem;
   }
   .project-link {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    min-block-size: 2rem;
-    padding: 0.2rem 0;
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+    padding: 0.25rem 0;
     border: none;
     background: none;
     color: var(--color-ink);
@@ -320,10 +321,6 @@ const shortName = (title: string) => title.split(' — ')[0];
   .project-link--accent { color: var(--color-crimson-text); }
   .project-link--accent:hover { color: var(--color-ink); }
   .arrow { font-size: 1.05rem; line-height: 1; color: var(--color-crimson-text); }
-
-  @media (pointer: coarse) {
-    .project-link { min-block-size: 2.75rem; }
-  }
 
   @container (max-width: 24rem) {
     .project-footer-actions { flex-direction: column; align-items: flex-start; }

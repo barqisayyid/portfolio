@@ -232,7 +232,8 @@ const allSkills = [...new Set(experiences.flatMap((e) => e.data.skills))];
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    min-block-size: 2rem;
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
     font-size: 0.85rem;
     font-weight: 700;
     color: var(--color-crimson-text);
@@ -240,9 +241,6 @@ const allSkills = [...new Set(experiences.flatMap((e) => e.data.skills))];
     text-underline-offset: 3px;
   }
   .related-list a:hover { color: var(--color-ink); }
-  @media (pointer: coarse) {
-    .related-list a { min-block-size: 2.75rem; }
-  }
 
   .skills-section { padding-block: 1rem 2rem; }
 
