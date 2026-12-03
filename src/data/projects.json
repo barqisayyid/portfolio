@@ -6,6 +6,8 @@
     "category": "Web Application",
     "year": 2026,
     "description": "Aplikasi web progresif (PWA) untuk presensi, pengajuan izin, dan pemantauan peserta magang Balai Bahasa Sumbar, dengan validasi lokasi GPS dan ekspor laporan otomatis.",
+    "thumbnail": "../assets/images/projects/maganghub-cover.png",
+    "thumbnailAlt": "Tampilan pembuka aplikasi PWA MagangHub Balai Bahasa Provinsi Sumatera Barat dengan ilustrasi Rumah Gadang",
     "technologies": [
       "React 19",
       "Vite",
@@ -25,6 +27,32 @@
       "Pengajuan izin daring (Sakit, Izin, Dinas Luar) dengan unggah bukti ke Supabase Storage, plus manajemen peserta per batch dan pengumuman dari admin.",
       "Dashboard analitik kehadiran dengan Recharts, serta ekspor laporan ke PDF berkop surat resmi dan Excel tiga sheet."
     ],
+    "gallery": [
+      {
+        "image": "../assets/images/projects/maganghub-1.png",
+        "alt": "Halaman masuk peserta magang MagangHub dengan input email dan kata sandi"
+      },
+      {
+        "image": "../assets/images/projects/maganghub-2.png",
+        "alt": "Beranda peserta magang menampilkan status hadir tepat waktu, jadwal kerja WIB, lokasi kantor, dan rekap bulanan"
+      },
+      {
+        "image": "../assets/images/projects/maganghub-3.png",
+        "alt": "Halaman presensi dengan validasi geofencing GPS dan indikator jarak dari kantor"
+      },
+      {
+        "image": "../assets/images/projects/maganghub-4.png",
+        "alt": "Formulir pengajuan izin daring dengan kategori Sakit, Izin, Terlambat, Dinas Luar dan unggah bukti pendukung"
+      },
+      {
+        "image": "../assets/images/projects/maganghub-5.png",
+        "alt": "Daftar riwayat pengajuan izin dan dinas luar beserta filter status persetujuan"
+      },
+      {
+        "image": "../assets/images/projects/maganghub-6.png",
+        "alt": "Riwayat kehadiran bulanan dengan kalender interaktif dan penanda status kehadiran"
+      }
+    ],
     "isDummy": false
   },
   {
@@ -34,6 +62,8 @@
     "category": "Information System",
     "year": 2026,
     "description": "Portal keterbukaan informasi publik Balai Bahasa Sumbar: repositori dokumen, layanan permohonan dan pengaduan daring, serta dashboard admin terpadu.",
+    "thumbnail": "../assets/images/projects/ppid-cover.png",
+    "thumbnailAlt": "Halaman beranda Portal PPID Balai Bahasa Provinsi Sumatera Barat dengan foto kantor dan pintasan permohonan informasi",
     "technologies": [
       "Laravel 13",
       "PHP 8.3",
@@ -52,6 +82,20 @@
       "Repositori informasi publik dalam 5 kategori dengan pencarian tabel interaktif dan pratinjau PDF langsung di browser.",
       "Dashboard admin dengan ringkasan metrik layanan, unduh lampiran privat, import/export agenda via Excel, dan audit trail aktivitas."
     ],
+    "gallery": [
+      {
+        "image": "../assets/images/projects/ppid-1.png",
+        "alt": "Seksi identitas portal dan maklumat pelayanan PPID Balai Bahasa Provinsi Sumatera Barat"
+      },
+      {
+        "image": "../assets/images/projects/ppid-2.png",
+        "alt": "Direktori profil pegawai dengan kolom pencarian nama atau jabatan serta filter kategori"
+      },
+      {
+        "image": "../assets/images/projects/ppid-3.png",
+        "alt": "Halaman panduan tata cara permohonan informasi publik secara bertahap"
+      }
+    ],
     "isDummy": false
   },
   {
@@ -61,6 +105,8 @@
     "category": "Information System",
     "year": 2026,
     "description": "Portal layanan publik digital Balai Bahasa Sumbar dengan formulir dinamis, verifikasi OTP, pelacakan status, dan dashboard internal berbasis peran.",
+    "thumbnail": "../assets/images/projects/silek-cover.png",
+    "thumbnailAlt": "Halaman beranda Portal SILEK Unit Layanan Terpadu Daring Balai Bahasa Provinsi Sumatera Barat",
     "technologies": [
       "Laravel 13",
       "Livewire 3",
@@ -79,6 +125,20 @@
       "Pelacakan progres real-time, unduh dokumen balasan resmi, dan pengiriman ulang berkas saat status Perlu Perbaikan.",
       "Dashboard internal 4 peran dengan grafik tren 7 hari, disposisi petugas, ekspor laporan CSV, manajemen konten/FAQ, dan log audit."
     ],
+    "gallery": [
+      {
+        "image": "../assets/images/projects/silek-1.png",
+        "alt": "Katalog layanan publik SILEK mencakup Pemagangan, UKBI, Perpustakaan, dan Konsultasi"
+      },
+      {
+        "image": "../assets/images/projects/silek-2.png",
+        "alt": "Empat tahapan alur pengajuan layanan daring mulai dari pemilihan layanan hingga penerbitan dokumen resmi"
+      },
+      {
+        "image": "../assets/images/projects/silek-3.png",
+        "alt": "Halaman detail layanan Pemagangan dengan informasi program dan tombol pengajuan daring"
+      }
+    ],
     "isDummy": false
   },
   {
@@ -88,6 +148,8 @@
     "category": "Information System",
     "year": 2026,
     "description": "PWA mobile-first untuk mengelola agenda kedinasan Kepala Balai Bahasa Sumbar, dengan deteksi bentrok jadwal, notifikasi WhatsApp berjenjang, dan konfirmasi cepat tanpa login.",
+    "thumbnail": "../assets/images/projects/sipap-cover.png",
+    "thumbnailAlt": "Beranda PWA SIPAP menampilkan jam WIB real-time, kartu agenda harian bernuansa Minangkabau, dan agenda terdekat",
     "technologies": [
       "Next.js 15",
       "React 19",
@@ -106,6 +168,20 @@
       "Dasbor agenda terpusat dengan jam WIB, kalender, lampiran surat terproteksi (Signed URL), ekspor kalender .ics, dan peringatan jadwal bentrok.",
       "Notifikasi WhatsApp berjenjang (rekap pagi, pengingat H-1 dan 2 jam sebelum acara, eskalasi bila belum dikonfirmasi) dengan cadangan Web Push dan halaman log.",
       "Konfirmasi Hadir atau Didisposisikan dalam satu ketukan lewat tautan bertoken aman, didukung 5 peran pengguna dan proteksi agenda sensitif."
+    ],
+    "gallery": [
+      {
+        "image": "../assets/images/projects/sipap-1.png",
+        "alt": "Detail agenda resmi Balai Bahasa lengkap dengan nomor surat, jadwal WIB, lokasi, pakaian, dan status kehadiran"
+      },
+      {
+        "image": "../assets/images/projects/sipap-2.png",
+        "alt": "Kalender bulanan agenda pimpinan dengan penanda tanggal dan ringkasan kegiatan harian"
+      },
+      {
+        "image": "../assets/images/projects/sipap-3.png",
+        "alt": "Daftar agenda kedinasan pimpinan dengan kolom pencarian dan filter status konfirmasi"
+      }
     ],
     "isDummy": false
   }
